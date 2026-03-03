@@ -5,7 +5,7 @@ const net = require("net");
 
 const BASE = process.env.GATEWAY_BASE || "http://127.0.0.1:28100";
 const USERNAME = process.env.AUTH_USERNAME || "portal";
-const PASSWORD = process.env.AUTH_PASSWORD || "wqzsawqzs0910";
+const PASSWORD = process.env.AUTH_PASSWORD || "change_this_password_now";
 const CONCURRENCY = Number(process.env.STRESS_CONCURRENCY || 20);
 const REQUESTS = Number(process.env.STRESS_REQUESTS || 120);
 const TIMEOUT_MS = Number(process.env.STRESS_TIMEOUT_MS || 30000);

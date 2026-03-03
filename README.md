@@ -1,11 +1,13 @@
 # auth-gateway-stress-kit
 
-用于验证 Auth Gateway 稳定性的最小压测工具集。
+用于验证 Auth Gateway 稳定性的最小压测工具集，同时包含去敏后的 `auth-gateway` 本体源码。
 
 ## 提供内容
 
 - `scripts/stress-auth.js`
   - 覆盖登录、CSRF、settings get/save、并发保存、超大包体、logout、未授权 WS 升级拦截
+- `auth-gateway/`
+  - 去敏发布版网关源码（`server.js`、`Dockerfile`、`public/`、`.env.example`、修复说明）
 - `docs/INTERVIEW_CASE_AUTH_GATEWAY.md`
   - 这次修复的完整复盘（可用于面试叙述）
 
@@ -25,7 +27,7 @@ npm run stress
 ```bash
 GATEWAY_BASE=http://127.0.0.1:28100 \
 AUTH_USERNAME=portal \
-AUTH_PASSWORD=wqzsawqzs0910 \
+AUTH_PASSWORD=change_this_password_now \
 STRESS_CONCURRENCY=50 \
 STRESS_REQUESTS=400 \
 STRESS_JITTER_MS=80 \
