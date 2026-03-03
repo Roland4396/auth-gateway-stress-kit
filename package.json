@@ -1,0 +1,14 @@
+{
+  "name": "auth-gateway-stress-kit",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Auth gateway login/csrf/settings-save stress test kit.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "stress": "node scripts/stress-auth.js"
+  }
+}
